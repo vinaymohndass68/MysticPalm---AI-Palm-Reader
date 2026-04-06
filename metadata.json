@@ -1,0 +1,7 @@
+{
+  "name": "MysticPalm - AI Palm Reader",
+  "description": "Unlock the secrets hidden in your palms using advanced AI vision and ancient palmistry techniques.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
